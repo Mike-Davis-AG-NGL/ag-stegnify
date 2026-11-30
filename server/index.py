@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 CORS(
     app,
-    resources={r"/api/*":{"origins": ["http://localhost:5173","https://ag-stegnify.web.app"]}}
+    resources={r"/api/*":{"origins": ["http://localhost:5173","https://stegnify.web.app"]}}
 )
 
 from Routes.encoder import encoder
