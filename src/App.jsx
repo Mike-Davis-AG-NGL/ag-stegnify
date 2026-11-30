@@ -53,7 +53,7 @@ export const App = () => {
     setResultMessage("");
 
     try {
-      const response = await axios.post("http://localhost:5000/api/encoder/", formData, { responseType: "blob" });
+      const response = await axios.post("https://ag-stegnify.onrender.com/api/encoder/", formData, { responseType: "blob" });
       setEncodedImage(response.data);
       setResultMessage("Your message was successfully encoded!");
     } catch (error) {
@@ -81,7 +81,7 @@ export const App = () => {
     setResultMessage("");
 
     try {
-      const response = await axios.post("http://localhost:5000/api/decoder/", formData);
+      const response = await axios.post("https://ag-stegnify.onrender.com/api/decoder/", formData);
       setResultMessage(response.data.message);
     } catch (error) {
       setErrorMessage("Decoding failed. Please try again.", error.message);
