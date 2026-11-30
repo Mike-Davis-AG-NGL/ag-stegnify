@@ -1,0 +1,52 @@
+.message-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 2.1875rem;
+    text-align: left;
+}
+
+.message-title {
+    color: #F1F5F9;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.message-input {
+    width: 100%;
+    min-height: 150px;
+    box-sizing: border-box;
+    resize: vertical;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    background-color: #0F1F1A;
+    color: #F1F5F9;
+
+    border: 1px solid #244237;
+    border-radius: 10px;
+
+    padding: 14px;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.6;
+
+    outline: none;
+    transition: border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.message-input::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
+
+.message-input::placeholder {
+    color: #647C70;
+}
+
+.message-input:focus {
+    border-color: #00C281;
+    box-shadow: 0 0 0 3px rgba(0, 194, 129, 0.12);
+}

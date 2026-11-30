@@ -1,0 +1,114 @@
+:root {
+  /* Brand */
+  --brand-primary: #00C281;
+  --brand-hover: #00A86B;
+  --brand-muted: #BFC8C6;
+
+  /* Backgrounds */
+  --bg-primary: #0A0F0D;
+  --bg-secondary: #0F1F1A;
+  --bg-card: #172720;
+
+  /* Text */
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+
+  /* Borders and status */
+  --border-color: #244237;
+  --success: #10B981;
+  --error: #EF4444;
+  --warning: #FACC15;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+}
+
+.head {
+  padding-bottom: 20px;
+}
+
+.head .txt {
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 30px;
+}
+
+.upload-ui,
+.message-box,
+.proceed-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.bd-card {
+  background: #172720 !important;
+  color: #F1F5F9 !important;
+  border: 1px solid #244237;
+  border-radius: 18px !important;
+  box-shadow: 0 0 30px rgba(0, 194, 129, 0.12);
+}
+
+.bd-card-con {
+  padding: 24px !important;
+}
+
+.bd-title {
+  color: #00C281 !important;
+  font-weight: 700 !important;
+  margin-bottom: 12px !important;
+}
+
+.bd-message {
+  color: #94A3B8 !important;
+  line-height: 1.6 !important;
+}
+
+.decoded-message {
+  margin-top: 16px;
+  padding: 16px;
+  background: #0F1F1A;
+  border: 1px solid #244237;
+  border-radius: 10px;
+  color: #F1F5F9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 250px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.decoded-message::-webkit-scrollbar {
+  display: none;
+  width: 0;
+}
+
+.bd-card-act {
+  padding: 16px 24px 24px !important;
+  gap: 10px;
+}
+
+.bd-card-act-btn1 {
+  background: #00C281 !important;
+  color: #0A0F0D !important;
+  font-weight: 700 !important;
+}
+
+.bd-card-act-btn1:hover {
+  background: #00A86B !important;
+}
+
+.bd-card-act-btn2 {
+  color: #F1F5F9 !important;
+  border: 1px solid #244237 !important;
+}
